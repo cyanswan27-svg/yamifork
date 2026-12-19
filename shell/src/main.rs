@@ -36,7 +36,6 @@ mod dbus;
 mod ddc;
 mod dirs;
 mod doctor;
-mod dock;
 mod fonttab;
 mod i18n;
 mod config;
